@@ -1,0 +1,1 @@
+Simple setUp for Keycloak social login
